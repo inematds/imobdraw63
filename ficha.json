@@ -1,0 +1,13 @@
+{
+  "nome": "Casa das Araucárias",
+  "local": "Vila do Lago",
+  "andares": 4,
+  "madeira": "#ae6138",
+  "unidades": [
+    { "nome": "Jardim", "area": 54, "quartos": 1 },
+    { "nome": "Mirante", "area": 82, "quartos": 2 }
+  ],
+  "preco": "A partir de R$ 690 mil",
+  "contato": "Agende uma visita",
+  "foto": ""
+}
