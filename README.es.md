@@ -12,6 +12,24 @@ Convierte la ficha de un complejo residencial en un video 3D vertical. En el est
 
 La Casa das Araucárias, el precio, el barrio y los planos son ficticios. La arquitectura es un modelo editable. El mapa no utiliza geolocalización. La superficie indicada proviene de la ficha y no corresponde a un dibujo a escala. Las habitaciones ilustran la diferencia entre dos distribuciones de la vivienda. Para anuncios reales, adapta el mapa, la arquitectura y los textos con datos verificados e imágenes autorizadas. Mantén la indicación de que la imagen es ilustrativa.
 
+## Qué incluye el kit
+
+Este kit te ayuda a convertir la ficha de un conjunto residencial en un video vertical animado en 3D, con fachada, planos ilustrativos y tu mensaje final. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Estudio en el navegador](index.html)**: muestra la vista previa del video en silencio y te permite editar los campos del inmueble y descargar la ficha lista.
+- **[Ficha del inmueble](ficha.json)**: guarda el nombre, el barrio, la cantidad de pisos, el color de la madera, los datos de dos departamentos, el precio, el contacto y una foto opcional.
+- **[Maqueta 3D](modelo.js)**: arma un edificio de 2 a 6 pisos con departamentos amueblados de 1 o 2 dormitorios, sin escala real.
+- **[Recorrido de cámara y escenas](estudio.js)**: lleva la cámara del barrio al departamento, con un mapa ilustrativo, una transición al anochecer, los pisos separados y la oferta.
+- **[Generador de video](ferramentas/render.mjs)**: genera en tu computadora el video de 40 segundos del inmueble o el de 29 segundos que presenta el kit, ambos con música.
+
+**Qué incluye**
+
+- **[Manual paso a paso](PLAYBOOK.es.md)**: explica en tres idiomas cómo instalar el kit, revisar las imágenes, generar los videos y adaptar la ficha.
+- **[Pruebas automáticas](testes.test.js)**: verifican que se acepte la ficha de ejemplo, se rechacen los datos inválidos y se armen los pisos.
+- **[Música, tipografía y biblioteca 3D](vendor/)**: reúne en la carpeta del kit la música del video, la tipografía de los títulos y el código que dibuja en 3D.
+
 ## El proceso, de principio a fin
 
 1. 🧠 Descarga el proyecto en una computadora con Linux, Git, Node 24 y FFmpeg con libx264. Abre la terminal y ejecuta los siguientes comandos. Playwright controla el navegador durante la grabación.

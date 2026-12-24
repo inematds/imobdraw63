@@ -12,6 +12,24 @@ Turn a condominium listing into a vertical 3D video. In the studio, edit the fie
 
 Casa das Araucárias, the price, the neighborhood, and the floor plans are fictional. The architecture is an editable model. The map does not use geolocation. The floor area comes from the listing, and the drawings are not to scale. The rooms illustrate how two different layouts serve different needs. For real listings, adapt the map, architecture, and copy using verified data and authorized images. Keep the label indicating that the images are for illustrative purposes.
 
+## What’s in the kit
+
+This kit helps you turn a condo development’s property sheet into an animated vertical 3D video showing the building exterior, illustrative floor plans, and your closing message. Here’s what you get:
+
+**Main components**
+
+- **[Browser studio](index.html)**: plays the preview without sound and lets you edit the property details and download the completed property sheet.
+- **[Property sheet](ficha.json)**: stores the property name, neighborhood, number of floors, wood color, two units, price, contact information, and an optional photo.
+- **[3D model](modelo.js)**: assembles a building with two to six floors and furnished one- or two-bedroom apartments. The model is not to scale.
+- **[Camera path and scenes](estudio.js)**: takes the camera from the neighborhood to the apartment, showing an illustrative map, the transition from day to night, the floors moving apart, and the property offer.
+- **[Video generator](ferramentas/render.mjs)**: creates a 40-second property video or a 29-second kit introduction on your computer, both with music.
+
+**What’s included**
+
+- **[Step-by-step guide](PLAYBOOK.en.md)**: explains in three languages how to install the kit, check the visuals, create the videos, and adapt the property sheet.
+- **[Automated tests](testes.test.js)**: verify that the sample property sheet is accepted, invalid data is rejected, and the floors are assembled.
+- **[Music, font, and 3D library](vendor/)**: includes the video soundtrack, the title font, and the code that renders the 3D scenes, all in the kit folder.
+
 ## The process from start to finish
 
 1. 🧠 Download the project on a Linux computer with Git, Node 24, and FFmpeg with libx264. Open a terminal and run the commands below. Playwright controls the browser during recording.

@@ -12,6 +12,24 @@ Transforme a ficha de um condomínio em um filme 3D vertical. No estúdio, edite
 
 A Casa das Araucárias, o preço, o bairro e as plantas são fictícios. A arquitetura é um modelo editável. O mapa não usa geolocalização. A área é uma informação da ficha e não representa um desenho em escala. Os cômodos ilustram a diferença entre dois programas de uso. Para anúncios reais adapte o mapa, a arquitetura e os textos com dados verificados e imagens autorizadas. Mantenha a identificação de imagem ilustrativa.
 
+## O que vem no kit
+
+Este kit serve para transformar a ficha de um condomínio em um vídeo vertical animado em 3D, com fachada, plantas ilustrativas e sua chamada final. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Estúdio no navegador](index.html)**: mostra a prévia do filme sem som, deixa editar os campos do imóvel e baixa a ficha pronta.
+- **[Ficha do imóvel](ficha.json)**: guarda nome, bairro, andares, cor da madeira, duas unidades, preço, contato e foto opcional.
+- **[Maquete 3D](modelo.js)**: monta o prédio de 2 a 6 andares e apartamentos mobiliados de 1 ou 2 quartos, sem escala real.
+- **[Roteiro de câmera e cenas](estudio.js)**: leva a câmera do bairro ao apartamento, com mapa ilustrativo, anoitecer, andares separados e oferta.
+- **[Gerador de vídeo](ferramentas/render.mjs)**: grava no computador o filme de 40 segundos do imóvel ou o de 29 que apresenta o kit, ambos com música.
+
+**O que vem junto**
+
+- **[Manual passo a passo](PLAYBOOK.md)**: explica como instalar, conferir as imagens, gerar os vídeos e adaptar a ficha, em três idiomas.
+- **[Testes automáticos](testes.test.js)**: confere se a ficha de exemplo é aceita, se dados inválidos são recusados e se os andares são montados.
+- **[Música, fonte e biblioteca 3D](vendor/)**: reúne a trilha do vídeo, a letra dos títulos e o código que desenha em 3D, já dentro da pasta.
+
 ## O processo, do início ao fim
 
 1. 🧠 Baixe o projeto em um computador Linux com Git, Node 24 e FFmpeg com libx264. Abra o terminal e rode os comandos a seguir. O Playwright controla o navegador durante a gravação.
