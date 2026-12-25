@@ -12,6 +12,13 @@ Transforme a ficha de um condomínio em um filme 3D vertical. No estúdio, edite
 
 A Casa das Araucárias, o preço, o bairro e as plantas são fictícios. A arquitetura é um modelo editável. O mapa não usa geolocalização. A área é uma informação da ficha e não representa um desenho em escala. Os cômodos ilustram a diferença entre dois programas de uso. Para anúncios reais adapte o mapa, a arquitetura e os textos com dados verificados e imagens autorizadas. Mantenha a identificação de imagem ilustrativa.
 
+## Quanto custa
+
+O guia, o estúdio e o kit são gratuitos, e gerar o vídeo no seu computador não tem cobrança por uso. A IA é opcional: se quiser que ela instale e exporte por você, pode precisar de uma assinatura. Confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Com o pedido pronto do guia, ela confere o que falta no computador, valida a ficha e ajuda a gerar o vídeo. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O estúdio mostra a prévia no navegador. No computador, o kit monta a maquete 3D, grava os quadros e junta a música, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para transformar a ficha de um condomínio em um vídeo vertical animado em 3D, com fachada, plantas ilustrativas e sua chamada final. Para isso, você recebe:

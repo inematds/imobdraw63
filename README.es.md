@@ -12,6 +12,13 @@ Convierte la ficha de un complejo residencial en un video 3D vertical. En el est
 
 La Casa das Araucárias, el precio, el barrio y los planos son ficticios. La arquitectura es un modelo editable. El mapa no utiliza geolocalización. La superficie indicada proviene de la ficha y no corresponde a un dibujo a escala. Las habitaciones ilustran la diferencia entre dos distribuciones de la vivienda. Para anuncios reales, adapta el mapa, la arquitectura y los textos con datos verificados e imágenes autorizadas. Mantén la indicación de que la imagen es ilustrativa.
 
+## Cuánto cuesta
+
+La guía, el estudio y el kit son gratuitos, y generar el video en tu computadora no tiene cobro por uso. La IA es opcional: si quieres que instale y exporte por ti, puede que necesites una suscripción. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional. Con la solicitud lista de la guía, revisa lo que falta en la computadora, valida la ficha y ayuda a generar el video. Esto consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** El estudio muestra la vista previa en el navegador. En la computadora, el kit arma la maqueta 3D, graba los cuadros y agrega la música, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a convertir la ficha de un conjunto residencial en un video vertical animado en 3D, con fachada, planos ilustrativos y tu mensaje final. Para eso, recibes lo siguiente:

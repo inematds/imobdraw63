@@ -12,6 +12,13 @@ Turn a condominium listing into a vertical 3D video. In the studio, edit the fie
 
 Casa das Araucárias, the price, the neighborhood, and the floor plans are fictional. The architecture is an editable model. The map does not use geolocation. The floor area comes from the listing, and the drawings are not to scale. The rooms illustrate how two different layouts serve different needs. For real listings, adapt the map, architecture, and copy using verified data and authorized images. Keep the label indicating that the images are for illustrative purposes.
 
+## How much it costs
+
+The guide, the studio, and the kit are free, and creating the video on your computer has no usage fees. AI is optional: if you want it to handle installation and export for you, you may need a subscription. Check the price on the official website.
+
+- **🧠 AI:** Optional. With the ready-made prompt from the guide, it checks what's missing on your computer, validates the form, and helps create the video. This uses your plan's limit.
+- **⚙️ Software, no AI:** The studio shows the preview in your browser. On your computer, the kit builds the 3D model, records the frames, and adds the music, without using any AI.
+
 ## What’s in the kit
 
 This kit helps you turn a condo development’s property sheet into an animated vertical 3D video showing the building exterior, illustrative floor plans, and your closing message. Here’s what you get:
